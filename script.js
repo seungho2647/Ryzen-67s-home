@@ -36,8 +36,8 @@ async function loadDivCards() {
     items.forEach(item => {
         const cardDiv = document.createElement("div");
         cardDiv.innerHTML =`
-            <h2>${item.date}</h2>
-            ${item.score ? `<h2>${item.score}</h2>` : ""}
+            <h2 style="color: yellow;">${item.date}</h2>
+            ${item.score ? `<h2 style="color: orange;">${item.score}</h2>` : ""}
             <h4>${item.who}</h4>
             <p>${item.whereWhen}</p>
         `;

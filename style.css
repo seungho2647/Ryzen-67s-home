@@ -107,7 +107,7 @@ button {
     color: white;
     border-radius: 10px;
     flex-shrink: 0;
-    width: 140px;
+    max-width: 180px;
     min-height: 180px;
     height: auto;
     border: none;
