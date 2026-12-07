@@ -8,7 +8,8 @@
 </head>
 <body>
     <header id="top">
-        <img src="img/rogo.jpg" alt="Ryzen 67s의 공식 로고" id="title">
+        <!--VVVV 이거 크리스마스 시즌 끝나고 원래대로 바꿔야함 ㅇㅇ VVVV-->
+        <img src="img/rogo(Christmas).png" alt="Ryzen 67s의 공식 로고" id="title" style="width: 130px;">
         <button id="loginDialog열기">로그인/회원가입</button>
         <button id="menu">☰</button>
     </header>
@@ -42,5 +43,10 @@
         <div id="scheduleCard"></div>
     </div>
     <script type="module" src="script.js"></script>
+    <!--VVVV 이거 크리스마스 시즌에만 쓰고 지나면 지우셈(그리고 이해하기) VVVV-->
+    <canvas id="snow" style="position:fixed;inset:0;pointer-events:none;z-index:9999"></canvas>
+    <script>
+    (()=>{const c=document.getElementById('snow'),x=c.getContext('2d');let w,h,f=[];const r=()=>{w=c.width=innerWidth;h=c.height=innerHeight};addEventListener('resize',r);r();f=Array.from({length:80},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*3+1,s:Math.random()+.5,a:Math.random()*6}));(function d(){x.clearRect(0,0,w,h);x.fillStyle='rgba(255,255,255,.8)';x.beginPath();for(const p of f){p.y+=p.s;p.x+=Math.sin(p.a+=.01)*.5;if(p.y>h)p.y=-5,p.x=Math.random()*w;x.moveTo(p.x,p.y);x.arc(p.x,p.y,p.r,0,7)}x.fill();requestAnimationFrame(d)})()})();
+    </script>
 </body>
 </html>
