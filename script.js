@@ -50,5 +50,4 @@ async function loadDivCards() {
 }
 loadDivCards();
 
-//json에 데이터 좀 쑤셔느셈 ㅇㅇ
 //그리고 그 카드 누르면 다이얼로그 띄우고 거기에 상세 데이터 ㄱ
