@@ -26,14 +26,14 @@ loginDialog나가기.addEventListener("click", () => {
 // 경기 일정 및 기록 json 연결
 async function loadDivCards() {
     try {
-        const responce = await fetch("./card.json");
-        if (!responce.ok) {
-            throw new Error(`Error! status code: ${responce.status}`)
+        const response = await fetch("./card.json");
+        if (!response.ok) {
+            throw new Error(`Error! status code: ${response.status}`)
         }
-    const items = await responce.json();
-    const container = document.getElementById("scheduleCard");
+    const items = await response.json();
 
     items.forEach(item => {
+        const container = document.getElementById("scheduleCard");
         const cardDiv = document.createElement("div");
         cardDiv.innerHTML =`
             <h2 style="color: yellow;">${item.date}</h2>
@@ -42,7 +42,16 @@ async function loadDivCards() {
             <p>${item.whereWhen}</p>
         `;
         container.appendChild(cardDiv);
-        cardDiv.classList.add("card");
+        cardDiv.classList.add("cardDiv");
+    });
+    items.forEach(item => {
+        const container = document.getElementById("scheduleCardDialog");
+        const cardDialog = document.createElement("dialog");
+        cardDialog.innerHTML =`
+            <h4>${item.detail}</h4>
+        `;
+        container.appendChild(cardDialog);
+        cardDialog.classList.add("defaultDialog");
     });
     } catch (error) {
         console.error("일정 카드를 불러오는 데 실패했습니다:", error);

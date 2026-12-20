@@ -13,9 +13,9 @@
         <button id="loginDialog열기">로그인/회원가입</button>
         <button id="menu">☰</button>
     </header>
-    <dialog id="loginDialog">
+    <dialog id="loginDialog" class="defaultDialog"> <!--login dialog-->
         <button class="나가기" id="loginDialog나가기">나가기</button>
-        <div id="loginDialog내용">
+        <div id="loginDialog내용" class="defaultDialog내용">
             <h2>로그인</h2>
             <input type="text" placeholder="id">
             <input type="password" placeholder="password">
@@ -23,9 +23,9 @@
             <p>아직 계정이 없나요? <span id="회원가입Dialog열기">회원가입</span>으로 계정을 생성하세요!</p>
         </div>
     </dialog>
-    <dialog id="회원가입Dialog">
+    <dialog id="회원가입Dialog" class="defaultDialog"> <!--회원가입 dialog-->
         <button class="나가기" id="회원가입Dialog나가기">나가기</button>
-        <div id="회원가입Dialog내용">
+        <div id="회원가입Dialog내용" class="defaultDialog내용">
         <h2>회원가입</h2>
         <input type="text" placeholder="id">
         <input type="password" placeholder="password">
@@ -33,7 +33,7 @@
         <button id="makeUser">계정 생성</button>
         </div>
     </dialog>
-    <div id="cardDialog"></div> <!--여기 있음!!!-->
+    <dialog id="scheduleCardDialog"></dialog>
     <div id="게시판">
         <h2>게시판</h2>
         <p>아직 게시물이 없습니다.</p>
