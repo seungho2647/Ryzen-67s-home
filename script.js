@@ -26,7 +26,7 @@ loginDialog나가기.addEventListener("click", () => {
 // 경기 일정 및 기록 json 연결
 async function loadDivCards() {
     try {
-        const responce = await fetch("./data.json");
+        const responce = await fetch("./card.json");
         if (!responce.ok) {
             throw new Error(`Error! status code: ${responce.status}`)
         }
@@ -37,7 +37,7 @@ async function loadDivCards() {
         const cardDiv = document.createElement("div");
         cardDiv.innerHTML =`
             <h2 style="color: yellow;">${item.date}</h2>
-            ${item.score ? `<h2 style="color: orange;">${item.score}</h2>` : ""}
+            <h2 style="color: orange;">${item.score}</h2>
             <h4>${item.who}</h4>
             <p>${item.whereWhen}</p>
         `;

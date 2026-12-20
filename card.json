@@ -3,36 +3,42 @@
         "date": "1/2(Sat)",
         "who": "HP Backrooms",
         "whereWhen": "미정",
-        "score": ""
+        "score": "",
+        "detail": ""
     },
     {
         "date": "12/26(Sat)",
         "who": "HP Backrooms",
         "whereWhen": "미정",
-        "score": ""
+        "score": "",
+        "detail": ""
     },
     {
         "date": "12/19(Sat)",
         "who": "HP Backrooms",
         "whereWhen": "67 필드",
-        "score": "HP 53:43 RS"
+        "score": "HP 53:43 RS",
+        "detail": ""
     },
     {
         "date": "11/19(Sat)",
         "who": "HP Backrooms",
         "whereWhen": "HP 파크",
-        "score": "HP 0:25 RS"
+        "score": "HP 0:25 RS",
+        "detail": ""
     },
     {
         "date": "11/14(Sat)",
         "who": "HP Backrooms",
         "whereWhen": "HP 파크",
-        "score": "HP 15:21 RS"
+        "score": "HP 15:21 RS",
+        "detail": ""
     },
     {
         "date": "10/24(Sat)",
         "who": "HP Backrooms",
         "whereWhen": "HP 파크",
-        "score": "HP 12:10 RS"
+        "score": "HP 12:10 RS",
+        "detail": ""
     }
 ]
